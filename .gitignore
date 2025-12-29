@@ -1,0 +1,19 @@
+# Ignore everything
+*
+
+# But not these files/folders
+!.gitignore
+!README.md
+!requirements.txt
+!src/
+!src/**
+!scripts/
+!scripts/**
+
+# Ignore pycache even in allowed folders
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore macOS files
+.DS_Store
